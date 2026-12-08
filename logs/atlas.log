@@ -1,0 +1,3 @@
+Reading and validating complete count workbook ...
+Validated 58037 gene rows x 100 sample libraries
+{"samples": 100, "raw_genes": 58037, "mapped_symbols": 19831, "eligible_coverage": 109, "SPP1_spearman_rho": -0.12264026402640263, "out": "C:\\Users\\wangyang\\Desktop\\singlecell_ST_WSI\\BCMC\\results\\bcbm\\atlas"}

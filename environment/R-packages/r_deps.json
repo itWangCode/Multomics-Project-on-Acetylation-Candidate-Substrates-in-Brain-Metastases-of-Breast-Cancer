@@ -1,0 +1,52 @@
+[
+  {
+    "package": "glmnet",
+    "version": "5.2",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/glmnet_5.2.zip"
+  },
+  {
+    "package": "Rcpp",
+    "version": "1.1.2",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/Rcpp_1.1.2.zip"
+  },
+  {
+    "package": "RcppEigen",
+    "version": "0.3.4.0.2",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/RcppEigen_0.3.4.0.2.zip"
+  },
+  {
+    "package": "shape",
+    "version": "1.4.6.1",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/shape_1.4.6.1.zip"
+  },
+  {
+    "package": "foreach",
+    "version": "1.5.2",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/foreach_1.5.2.zip"
+  },
+  {
+    "package": "iterators",
+    "version": "1.0.14",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/iterators_1.0.14.zip"
+  },
+  {
+    "package": "data.table",
+    "version": "1.18.6.1",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/data.table_1.18.6.1.zip"
+  },
+  {
+    "package": "qs2",
+    "version": "0.4.0",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/qs2_0.4.0.zip"
+  },
+  {
+    "package": "charport",
+    "version": "0.2.0",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/charport_0.2.0.zip"
+  },
+  {
+    "package": "RcppParallel",
+    "version": "6.2.1",
+    "url": "https://cran.r-project.org/bin/windows/contrib/4.5/RcppParallel_6.2.1.zip"
+  }
+]

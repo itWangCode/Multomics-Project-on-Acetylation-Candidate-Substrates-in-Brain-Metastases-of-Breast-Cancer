@@ -1,0 +1,32 @@
+{
+  "results": "C:\\Users\\wangyang\\Desktop\\singlecell_ST_WSI\\BCMC\\results\\bcbm\\bulk",
+  "classifier": {
+    "GSE125989": {
+      "auc": 0.83203125,
+      "auc_ci95_cluster_bootstrap": [
+        0.7109375,
+        0.9609375
+      ],
+      "balanced_accuracy_at_0.5": 0.84375,
+      "brier": 0.19121723159712561,
+      "n": 32,
+      "positive": 16,
+      "ci_note": "Conditional bootstrap of saved predictions; internal CV training dependence not fully captured",
+      "evaluation": "nested_leave_patient_out"
+    },
+    "GSE43837": {
+      "auc": 0.6786703601108033,
+      "auc_ci95_cluster_bootstrap": [
+        0.5124649859943977,
+        0.8409090909090908
+      ],
+      "balanced_accuracy_at_0.5": 0.5263157894736842,
+      "brier": 0.37445894780458083,
+      "n": 38,
+      "positive": 19,
+      "ci_note": "Conditional bootstrap of saved predictions; internal CV training dependence not fully captured",
+      "evaluation": "independent_HER2_validation"
+    }
+  },
+  "signature_coverage": 98
+}

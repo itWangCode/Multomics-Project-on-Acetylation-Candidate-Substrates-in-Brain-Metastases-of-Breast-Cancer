@@ -1,0 +1,30 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+qs2 0.4.0
+           cohort cached_expression_samples cached_survival_rows genes events
+TCGA         TCGA                       436                  436   110     97
+GSE29621 GSE29621                        65                   65   109     25
+GSE17536 GSE17536                       177                  177   109     73
+         unique_sample_ids unique_patient_or_titles duplicate_patient_or_titles
+TCGA                   436                      436                           0
+GSE29621                65                       65                           0
+GSE17536               177                      177                           0
+         primary_tumor_code_01 columns_match_survival_order finite_expression
+TCGA                       436                         TRUE              TRUE
+GSE29621                    NA                         TRUE              TRUE
+GSE17536                    NA                         TRUE              TRUE
+         missing_survival expression_min expression_max raw_OS_time_matches
+TCGA                    0       0.000000       12.44687                  NA
+GSE29621                0       4.519049       12.82434                TRUE
+GSE17536                0       4.469368       13.21046                TRUE
+         raw_OS_event_matches unknown_raw_DFS
+TCGA                       NA              NA
+GSE29621                 TRUE              NA
+GSE17536                 TRUE              32
+                                                                                                                time_unit_provenance
+TCGA                                                   Unverified cache: original OS.txt absent; legacy code divides days by 30.4375
+GSE29621 Legacy script/paper preprocessing says months; local series metadata does not explicitly label units; no conversion applied
+GSE17536 Legacy script/paper preprocessing says months; local series metadata does not explicitly label units; no conversion applied

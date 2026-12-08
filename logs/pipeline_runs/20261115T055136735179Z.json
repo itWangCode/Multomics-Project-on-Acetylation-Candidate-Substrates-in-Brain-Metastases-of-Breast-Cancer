@@ -1,0 +1,51 @@
+[
+  {
+    "stage": "coad_figures",
+    "started_utc": "2026-11-15T05:51:36.735644+00:00",
+    "finished_utc": "2026-11-15T05:51:40.014205+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\coad_figures.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/render_coad_figures.py"
+    ]
+  },
+  {
+    "stage": "figure_quality",
+    "started_utc": "2026-11-15T05:51:40.015339+00:00",
+    "finished_utc": "2026-11-15T05:51:45.234030+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\figure_quality.log",
+    "command": [
+      "C:\\Users\\wangyang\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "code/runners/verify_figures.py",
+      "--render"
+    ]
+  },
+  {
+    "stage": "report",
+    "started_utc": "2026-11-15T05:51:45.234896+00:00",
+    "finished_utc": "2026-11-15T05:51:45.980417+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\report.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/build_report.py"
+    ]
+  },
+  {
+    "stage": "inventory",
+    "started_utc": "2026-11-15T05:51:45.981360+00:00",
+    "finished_utc": "2026-11-15T05:51:52.780661+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\inventory.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/inventory_project.py"
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "action": "remove_verified_empty_directory",
+    "from": ".runtime"
+  },
+  {
+    "action": "preserve_generated_cache",
+    "from": "acquisition\\__pycache__",
+    "to": "code\\archived_bytecode\\acquisition\\__pycache__"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "acquisition"
+  },
+  {
+    "action": "preserve_generated_cache",
+    "from": "audit_bulk\\__pycache__",
+    "to": "code\\archived_bytecode\\audit_bulk\\__pycache__"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "audit_bulk"
+  },
+  {
+    "action": "preserve_generated_cache",
+    "from": "audit_single_spatial\\__pycache__",
+    "to": "code\\archived_bytecode\\audit_single_spatial\\__pycache__"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "audit_single_spatial"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "configs"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "data"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "datasets"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "inputs"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "logs"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "results"
+  },
+  {
+    "action": "remove_verified_empty_directory",
+    "from": "temp"
+  }
+]

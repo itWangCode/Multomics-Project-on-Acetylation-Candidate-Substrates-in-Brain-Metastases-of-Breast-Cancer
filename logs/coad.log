@@ -1,0 +1,20 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+outer fold 1 complete
+outer fold 2 complete
+outer fold 3 complete
+outer fold 4 complete
+outer fold 5 complete
+           cohort   n events   C_index  CI_lower  CI_upper
+1            TCGA 436     97 0.7732712 0.7079656 0.8326743
+2        GSE29621  65     25 0.5157800 0.4088440 0.6294322
+3        GSE17536 177     73 0.5327283 0.4592570 0.5971826
+4 TCGA_nested_OOF 436     97 0.6460250 0.5839831 0.7106306
+  median_split_logrank_p                        role
+1           8.292590e-11           apparent_training
+2           3.867769e-01 external_no_model_selection
+3           3.654675e-01 external_no_model_selection
+4           1.897323e-04  nested_internal_validation

@@ -1,0 +1,54 @@
+[
+  {
+    "from": "datasets\\bcbm\\raw\\GSE12276",
+    "to": "data\\bulk\\bcbm\\raw\\GSE12276"
+  },
+  {
+    "from": "datasets\\bcbm\\raw\\GSE125989",
+    "to": "data\\bulk\\bcbm\\raw\\GSE125989"
+  },
+  {
+    "from": "datasets\\bcbm\\raw\\GSE2034\\filelist.txt",
+    "to": "data\\bulk\\bcbm\\raw\\GSE2034\\filelist.txt"
+  },
+  {
+    "from": "datasets\\bcbm\\raw\\GSE2034\\GSE2034_series_matrix.txt.gz",
+    "to": "data\\bulk\\bcbm\\raw\\GSE2034\\GSE2034_series_matrix.txt.gz"
+  },
+  {
+    "from": "datasets\\bcbm\\raw\\GSE322943",
+    "to": "data\\bulk\\bcbm\\raw\\GSE322943"
+  },
+  {
+    "from": "datasets\\bcbm\\raw\\GSE43837",
+    "to": "data\\bulk\\bcbm\\raw\\GSE43837"
+  },
+  {
+    "from": "datasets\\bcbm\\raw\\platforms",
+    "to": "data\\bulk\\bcbm\\raw\\platforms"
+  },
+  {
+    "from": "datasets\\bcbm\\metadata",
+    "to": "data\\bulk\\bcbm\\metadata"
+  },
+  {
+    "from": "datasets\\bcbm\\manifests",
+    "to": "data\\bulk\\bcbm\\manifests"
+  },
+  {
+    "from": "datasets\\bcbm\\processed",
+    "to": "data\\bulk\\bcbm\\processed"
+  },
+  {
+    "from": "acquisition\\fetch_bcbm.py",
+    "to": "code\\acquisition\\fetch_bcbm.py"
+  },
+  {
+    "from": "acquisition\\README.md",
+    "to": "code\\acquisition\\README.md"
+  },
+  {
+    "from": "acquisition\\__pycache__\\fetch_bcbm.cpython-313.pyc",
+    "to": "code\\acquisition\\__pycache__\\fetch_bcbm.cpython-313.pyc"
+  }
+]

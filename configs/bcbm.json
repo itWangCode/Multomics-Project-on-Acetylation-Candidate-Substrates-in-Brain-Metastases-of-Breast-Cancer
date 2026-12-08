@@ -1,0 +1,20 @@
+{
+  "root": "..",
+  "seed": 20261115,
+  "results": "results/bcbm/bulk",
+  "processed": "data/bulk/bcbm/processed/bulk",
+  "substrates": "data/references/derived/substrates_110.csv",
+  "pathways": "data/references/resources/Reactome/ReactomePathways.gmt.zip",
+  "discovery": "GSE125989",
+  "external": "GSE43837",
+  "cohorts": [
+    {"id": "GSE125989", "matrix": "data/bulk/bcbm/raw/GSE125989/GSE125989_series_matrix.txt.gz",
+     "annotation": "data/bulk/bcbm/raw/platforms/GPL571.annot.gz", "samples": "data/bulk/bcbm/metadata/GSE125989_samples.tsv",
+     "scale": "log2", "paired": true,
+     "scale_evidence": "GSM3587381: VALUE=log2 mas5 signal; MAS5 mean-centered 600 then log2, already transformed"},
+    {"id": "GSE43837", "matrix": "data/bulk/bcbm/raw/GSE43837/GSE43837_series_matrix.txt.gz",
+     "annotation": "data/bulk/bcbm/raw/platforms/GPL1352.annot.gz", "samples": "data/bulk/bcbm/metadata/GSE43837_samples.tsv",
+     "scale": "linear_positive", "paired": false,
+     "scale_evidence": "GSM1071862: MAS5.0 simpleaffy processed intensities; inspected positive linear distribution, apply log2"}
+  ]
+}

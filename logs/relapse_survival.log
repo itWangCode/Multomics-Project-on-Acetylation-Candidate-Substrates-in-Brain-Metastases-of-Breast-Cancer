@@ -1,0 +1,91 @@
+Validated 286 patients, 107 distant events, 98 fixed genes
+{
+  "dataset": "GSE2034",
+  "role": "single-cohort breast-cancer distant-relapse survival methodology demonstration",
+  "endpoint_definition": {
+    "endpoint": "distant_relapse_free_survival",
+    "time_origin": "surgery",
+    "time_unit": "months",
+    "event_definition": "Original GEO clinical relapse=1 denotes distant relapse; 0 denotes no distant relapse at last follow-up. This is not brain-metastasis-specific survival.",
+    "source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE2nnn/GSE2034/soft/GSE2034_family.soft.gz",
+    "time_origin_evidence": "Primary-study reanalysis experimental procedures defines metastasis-free survival from surgery to metastasis diagnosis for these cohorts: https://pmc.ncbi.nlm.nih.gov/articles/PMC2749247/",
+    "time_unit_evidence": "GEO original named clinical table column: time to relapse or last follow-up (months)",
+    "event_definition_evidence": "GEO Series summary specifies 180 relapse-free node-negative patients and 106 patients with distant metastasis; clinical column relapse (1=True). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE2034",
+    "event_column": "event",
+    "time_column": "time",
+    "patient_id_column": "patient_id",
+    "raw_column_mapping": {
+      "time": "time to relapse or last follow-up (months)",
+      "event": "relapse (1=True)",
+      "patient_id": "PID",
+      "sample_id": "GEO asscession number"
+    },
+    "brain_relapse_flag_limitation": "Brain relapses flag is retained separately; no independently verified time-to-brain recurrence is available.",
+    "censoring_definition": "Original relapse=0: right censored at the recorded last-follow-up time; preserve the original table coding"
+  },
+  "patients": 286,
+  "distant_relapse_events": 107,
+  "clinical_source_audit": {
+    "raw_table_rows": 286,
+    "raw_event_1": 107,
+    "raw_event_0": 179,
+    "all_patient_ids_times_events_match_original": true,
+    "series_summary_discrepancy": "Series prose states 106/180; original named patient clinical table contains 107 events/179 censored. Preserve original row-level coding."
+  },
+  "features": 98,
+  "prior_genes": 110,
+  "rank_background": 12502,
+  "split": "70/30 fixed stratified patient holdout; seed 20261115",
+  "seed": 20261115,
+  "train_n": 200,
+  "test_n": 86,
+  "train_events": 75,
+  "test_events": 32,
+  "alpha": 10.0,
+  "heldout_Cindex": 0.5671846435100548,
+  "heldout_Cindex_ci95_conditional_bootstrap": [
+    0.45445689913389054,
+    0.6768278258524747
+  ],
+  "bootstrap_n": 2000,
+  "bootstrap_successful": 2000,
+  "bootstrap_note": "Patient bootstrap of fixed test predictions conditional on this split/model; does not include model-refit or split uncertainty",
+  "exclusions": {
+    "TAZ": "Ambiguous historical symbol: WWTR1 coactivator versus TAFAZZIN; no stable identifier to resolve"
+  },
+  "environment": {
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.7.2",
+      "matplotlib": "3.10.6",
+      "statsmodels": "0.14.5"
+    }
+  },
+  "input_sha256": {
+    "data\\bulk\\bcbm\\raw\\GSE2034\\GSE2034_series_matrix.txt.gz": "f6a99c62f0a291858f14806ad7b5faf1da159f88630d11cfe994815ff3bf9ea3",
+    "data\\bulk\\bcbm\\raw\\GSE2034\\GSE2034_family.soft.gz": "1fa927dc72870434ba799041dcb6dcd292cbb77ab1eac203ea8e5d51272cd279",
+    "data\\bulk\\bcbm\\raw\\platforms\\GPL96.annot.gz": "88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4",
+    "data\\bulk\\bcbm\\metadata\\GSE2034_clinical.tsv": "9686651f388125378b58533c71d6867d75248be550bf9adbac928aa10db167c2",
+    "data\\bulk\\bcbm\\metadata\\GSE2034_endpoint.json": "d4ff60472c2b7b8520110ee3ae097668fb35a36fcf8fe7ee0d42d16ad773dc2b",
+    "data\\references\\derived\\substrates_110.csv": "b15f107fcbdd156859af520b741aca6f9f0ed476cf12ba7eabc4e52715c98160"
+  },
+  "source_sha256": {
+    "code\\runners\\run_relapse_survival.py": "d1ec18e327bdccb47573ddd458e50544c8f02bebfbbaff19b061a49b9c02dfd9",
+    "code\\methodology\\src\\acetylomics\\survival.py": "cf91beb87d21701d71487939a5a4be90576044dde3a527fb1766f1ea7c5d261c",
+    "code\\methodology\\src\\acetylomics\\stats.py": "a6fc1b80c1ff9e6ba184e4bc37573d447311b7bc3db6b74d363637906d022fba",
+    "code\\methodology\\src\\acetylomics\\io.py": "6ae1829782652479996b1871a88c0565dc6575061cdb83c6ff459e4988bf825d",
+    "code\\methodology\\src\\acetylomics\\plotting.py": "ca741f44b4ed6d6ca457451338600b3d048a8912841b57e298b77b868bc8d182"
+  },
+  "limitations": [
+    "Not a BCBM postoperative survival model; endpoint is ANY distant relapse",
+    "Single-cohort held-out test, not external validation",
+    "No feature selection from outcomes; all available prior substrates excluding ambiguous TAZ retained",
+    "No direct acetylation-level measurement",
+    "No clinical covariate adjustment; ER/subtype and proliferation can confound interpretation",
+    "No absolute clinical-risk calibration or clinical decision recommendation"
+  ]
+}

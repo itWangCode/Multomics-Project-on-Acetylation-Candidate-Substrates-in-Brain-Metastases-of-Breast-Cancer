@@ -1,0 +1,1 @@
+{'tests': 277, 'BRCA_enzymes': 31, 'BRCA_median_rho': 0.37329530997518345, 'interpretation': 'matched RNA/protein concordance in supplied primary-cancer background; not brain-metastasis validation or acetyl-proteomics', 'provenance_limitation': 'supplied normalized cct files; original download metadata not present, original upstream processing not independently reconstructed'}

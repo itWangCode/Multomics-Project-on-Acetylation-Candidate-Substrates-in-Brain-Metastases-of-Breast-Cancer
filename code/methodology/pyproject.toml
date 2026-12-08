@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acetylomics-workflow"
+version = "0.1.0"
+description = "Auditable acetylation-substrate transcriptomic analyses"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "scikit-learn>=1.3", "matplotlib>=3.9", "statsmodels>=0.14", "threadpoolctl>=3.1"]
+
+[project.optional-dependencies]
+spatial = ["h5py>=3.8", "Pillow>=10"]
+atlas = ["openpyxl>=3.1"]
+quality = ["pypdf>=5", "Pillow>=10"]
+
+[project.scripts]
+acetylomics = "acetylomics.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

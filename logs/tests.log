@@ -1,0 +1,29 @@
+test_complete_count_validation_rejects_bad_values_and_version_duplicates (test_atlas.AtlasIntegrity.test_complete_count_validation_rejects_bad_values_and_version_duplicates) ... ok
+test_full_library_denominator_retains_unmapped_counts (test_atlas.AtlasIntegrity.test_full_library_denominator_retains_unmapped_counts) ... ok
+test_geo_rejects_guessed_or_mixed_library_metadata (test_atlas.AtlasIntegrity.test_geo_rejects_guessed_or_mixed_library_metadata) ... ok
+test_official_sample_ids_reordered_not_position_matched (test_atlas.AtlasIntegrity.test_official_sample_ids_reordered_not_position_matched) ... ok
+test_taz_excluded_even_if_input_annotation_contains_taz (test_atlas.AtlasIntegrity.test_taz_excluded_even_if_input_annotation_contains_taz) ... ok
+test_version_normalization_does_not_guess_aliases (test_atlas.AtlasIntegrity.test_version_normalization_does_not_guess_aliases) ... ok
+test_ambiguous_prior_is_excluded_without_alias_guessing (test_integrity.StatisticalIntegrity.test_ambiguous_prior_is_excluded_without_alias_guessing) ... ok
+test_bh_known_values_missing_not_in_denominator (test_integrity.StatisticalIntegrity.test_bh_known_values_missing_not_in_denominator) ... ok
+test_geo_repeated_metadata_and_ambiguous_probe (test_integrity.StatisticalIntegrity.test_geo_repeated_metadata_and_ambiguous_probe) ... ok
+test_nested_groups_and_frozen_inference (test_integrity.StatisticalIntegrity.test_nested_groups_and_frozen_inference) ... ok
+test_pairing_uses_identifiers_under_reordering (test_integrity.StatisticalIntegrity.test_pairing_uses_identifiers_under_reordering) ... ok
+test_rank_single_sample_invariance (test_integrity.StatisticalIntegrity.test_rank_single_sample_invariance) ... ok
+test_risk_direction_never_refitted_on_validation (test_integrity.StatisticalIntegrity.test_risk_direction_never_refitted_on_validation) ... ok
+test_coefficients_objective_predictions_and_direction (test_ridge_optimizer.RidgeObjectiveEquivalence.test_coefficients_objective_predictions_and_direction) ... ok
+test_original_coordinate_solver_loses_ties_in_installed_version (test_ridge_optimizer.RidgeObjectiveEquivalence.test_original_coordinate_solver_loses_ties_in_installed_version) ... ok
+test_original_solver_matches_without_time_ties (test_ridge_optimizer.RidgeObjectiveEquivalence.test_original_solver_matches_without_time_ties) ... ok
+test_censor_at_event_time_is_comparable (test_workflow_review.IndependentReview.test_censor_at_event_time_is_comparable) ... ok
+test_classifier_rejects_fractional_binary_labels (test_workflow_review.IndependentReview.test_classifier_rejects_fractional_binary_labels) ... ok
+test_probability_inference_requires_same_rank_universe (test_workflow_review.IndependentReview.test_probability_inference_requires_same_rank_universe) ... ok
+test_rank_rejects_missing_or_duplicate_identifiers (test_workflow_review.IndependentReview.test_rank_rejects_missing_or_duplicate_identifiers) ... ok
+test_repeated_patient_is_not_an_independent_pair (test_workflow_review.IndependentReview.test_repeated_patient_is_not_an_independent_pair) ... ok
+test_sparse_module_matches_dense_ranks_including_zero_ties (test_workflow_review.IndependentReview.test_sparse_module_matches_dense_ranks_including_zero_ties) ... ok
+test_survival_features_require_patient_alignment (test_workflow_review.IndependentReview.test_survival_features_require_patient_alignment) ... ok
+test_unknown_label_cannot_become_negative (test_workflow_review.IndependentReview.test_unknown_label_cannot_become_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.843s
+
+OK

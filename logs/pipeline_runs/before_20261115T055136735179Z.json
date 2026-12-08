@@ -1,0 +1,203 @@
+[
+  {
+    "stage": "verify_geo",
+    "started_utc": "2026-11-15T05:41:30.917554+00:00",
+    "finished_utc": "2026-11-15T05:41:38.098952+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\verify_geo.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/acquisition/fetch_bcbm.py"
+    ]
+  },
+  {
+    "stage": "verify_spatial",
+    "started_utc": "2026-11-15T05:41:38.100029+00:00",
+    "finished_utc": "2026-11-15T05:41:38.481118+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\verify_spatial.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/acquisition/fetch_spatial.py"
+    ]
+  },
+  {
+    "stage": "verify_single_cell",
+    "started_utc": "2026-11-15T05:41:38.482787+00:00",
+    "finished_utc": "2026-11-15T05:41:39.732723+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\verify_single_cell.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/single_cell/download_bcbm_sc.py",
+      "--root",
+      "C:\\Users\\wangyang\\Desktop\\singlecell_ST_WSI\\BCMC"
+    ]
+  },
+  {
+    "stage": "bulk",
+    "started_utc": "2026-11-15T05:41:39.733339+00:00",
+    "finished_utc": "2026-11-15T05:42:14.743315+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\bulk.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/run_bcbm.py"
+    ]
+  },
+  {
+    "stage": "relapse_transfer",
+    "started_utc": "2026-11-15T05:42:14.745968+00:00",
+    "finished_utc": "2026-11-15T05:42:30.130323+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\relapse_transfer.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/evaluate_relapse_transfer.py"
+    ]
+  },
+  {
+    "stage": "relapse_survival",
+    "started_utc": "2026-11-15T05:42:30.134145+00:00",
+    "finished_utc": "2026-11-15T05:42:39.090016+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\relapse_survival.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/run_relapse_survival.py"
+    ]
+  },
+  {
+    "stage": "atlas",
+    "started_utc": "2026-11-15T05:42:39.091179+00:00",
+    "finished_utc": "2026-11-15T05:43:14.940191+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\atlas.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/analyze_bcbm_atlas.py"
+    ]
+  },
+  {
+    "stage": "spatial",
+    "started_utc": "2026-11-15T05:43:14.942901+00:00",
+    "finished_utc": "2026-11-15T05:43:25.264066+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\spatial.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/run_bcbm_spatial.py"
+    ]
+  },
+  {
+    "stage": "single_cell",
+    "started_utc": "2026-11-15T05:43:25.264703+00:00",
+    "finished_utc": "2026-11-15T05:44:13.650166+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\single_cell.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/single_cell/run_bcbm_sc.py",
+      "--root",
+      "C:\\Users\\wangyang\\Desktop\\singlecell_ST_WSI\\BCMC"
+    ]
+  },
+  {
+    "stage": "cptac",
+    "started_utc": "2026-11-15T05:44:13.650667+00:00",
+    "finished_utc": "2026-11-15T05:44:22.896445+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\cptac.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/validate_cptac.py"
+    ]
+  },
+  {
+    "stage": "coad_integrity",
+    "started_utc": "2026-11-15T05:44:22.899356+00:00",
+    "finished_utc": "2026-11-15T05:44:24.423988+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\coad_integrity.log",
+    "command": [
+      "D:\\Program Files\\R\\R-4.6.1\\bin\\Rscript.EXE",
+      "code/audit_bulk/audit_cohort_integrity.R"
+    ]
+  },
+  {
+    "stage": "coad",
+    "started_utc": "2026-11-15T05:44:24.426282+00:00",
+    "finished_utc": "2026-11-15T05:44:51.791103+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\coad.log",
+    "command": [
+      "D:\\Program Files\\R\\R-4.6.1\\bin\\Rscript.EXE",
+      "code/audit_bulk/run_coad_validation.R"
+    ]
+  },
+  {
+    "stage": "coad_figures",
+    "started_utc": "2026-11-15T05:44:51.791761+00:00",
+    "finished_utc": "2026-11-15T05:44:54.655295+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\coad_figures.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/render_coad_figures.py"
+    ]
+  },
+  {
+    "stage": "tests",
+    "started_utc": "2026-11-15T05:44:54.658292+00:00",
+    "finished_utc": "2026-11-15T05:44:57.555239+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\tests.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "code/methodology/tests",
+      "-v"
+    ]
+  },
+  {
+    "stage": "report",
+    "started_utc": "2026-11-15T05:44:57.560147+00:00",
+    "finished_utc": "2026-11-15T05:44:58.286987+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\report.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/build_report.py"
+    ]
+  },
+  {
+    "stage": "inventory",
+    "started_utc": "2026-11-15T05:44:58.291388+00:00",
+    "finished_utc": "2026-11-15T05:45:08.901710+00:00",
+    "state": "complete",
+    "exit_code": 0,
+    "log": "logs\\inventory.log",
+    "command": [
+      "D:\\ProgramData\\anaconda3\\python.exe",
+      "code/runners/inventory_project.py"
+    ]
+  }
+]

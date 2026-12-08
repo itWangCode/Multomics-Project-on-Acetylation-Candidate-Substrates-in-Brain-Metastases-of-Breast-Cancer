@@ -1,0 +1,6 @@
+argv<-commandArgs(FALSE)
+script<-sub("^--file=","",argv[grepl("^--file=",argv)])
+root<-normalizePath(file.path(dirname(script),"..",".."),winslash="/")
+files<-list.files(file.path(root,"code"),pattern="\\.[Rr]$",recursive=TRUE,full.names=TRUE)
+for(file in files) parse(file,encoding="UTF-8")
+cat("Parsed",length(files),"R scripts; this is syntax verification, not dependency/data execution\n")

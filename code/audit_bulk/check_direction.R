@@ -1,0 +1,10 @@
+library(survival)
+d<-data.frame(time=1:8,event=rep(1,8),risk=8:1)
+f<-function(r) survival::concordance(survival::Surv(time,event)~r,data=d,reverse=TRUE)$concordance
+result<-data.frame(test=c("perfect_risk","reversed_risk"),C_index=c(f(d$risk),f(-d$risk)))
+stopifnot(identical(as.numeric(result$C_index),c(1,0)))
+argv<-commandArgs(FALSE);script<-sub("^--file=","",argv[grepl("^--file=",argv)])
+root<-normalizePath(file.path(dirname(script),"..",".."),winslash="/")
+out<-file.path(root,"results","coad","validation");dir.create(out,recursive=TRUE,showWarnings=FALSE)
+write.csv(result,file.path(out,"cindex_direction_regression.csv"),row.names=FALSE)
+print(result)
